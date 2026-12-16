@@ -1,12 +1,13 @@
 # Experimental Results
 
-| File | Description |
-|---|---|
-| bidirectional_comparison.csv | 雙向跨資料集驗證 |
-| bidirectional_comparison.png | 資料分布偏移比較圖 |
-| B2_fusion_summary.csv | 階層式融合效能比較 |
-| B2_fusion_comparison.png | 多模組融合比較圖 |
-| B2_module_contribution.csv | 各模組救援貢獻 |
-| training_history.csv | LSTM V2 訓練紀錄 |
+本資料夾包含 PhishGuard AI 的模型訓練紀錄、雙向跨資料集驗證及階層式證據融合實驗成果。
 
-The proposed hierarchical fusion rescued 28 missed phishing URLs while introducing only 5 additional primary false warnings in the external validation experiment.
+## Key Findings
+
+- 雙向跨資料集驗證支持資料分布偏移假設。
+- PhreshPhish 訓練模型的外部 ROC-AUC 達 90.78%。
+- 階層式融合成功救援 28 筆漏檢樣本。
+- 漏檢救援率達 3.93%，新增 5 筆主要警示誤報。
+- 相較 OR Fusion，額外主要警示誤報降低 28.57%。
+
+目前仍屬初步研究，模型泛化能力及整體誤報率仍有改善空間。
