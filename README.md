@@ -57,6 +57,19 @@ flowchart TD
 | Rescued Samples | 0 | 28 | **28** |
 | Extra False Positives | 0 | 7 | 5 |
 
+## 實驗成果圖｜Experimental Visualizations
+
+### 雙向跨資料集驗證
+
+![Bidirectional Validation](results/bidirectional_comparison.png)
+
+### 階層式融合效能比較
+
+![Fusion Comparison](results/B2_fusion_comparison.png)
+
+### 漏檢與誤報分析
+
+![Error Analysis](results/B2_error_comparison.png)
 ### Key Achievements
 
 - 成功救援 **28 筆**原始漏檢樣本。
