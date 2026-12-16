@@ -1,4 +1,4 @@
-# PhishGuard AI
+# PhishGuard AI [Project Status: Learning Project / Preliminary Research (PoC)]
 
 ### AI-Based Phishing URL Detection with Hierarchical Evidence Fusion
 
